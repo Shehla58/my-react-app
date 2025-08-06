@@ -1,0 +1,55 @@
+
+/* TimeTrackingTable.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.time-tracking-container {
+  width: 100%;
+  padding: 10px;
+  background-color: white;
+}
+
+.time-tracking-table {
+  width: 100%;
+  border-collapse: collapse;
+  /* border: 2px solid #007bff; */
+}
+
+.time-tracking-table th,
+.time-tracking-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  color: #333;
+}
+
+.time-tracking-table th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.time-tracking-table td {
+  color: #007bff;
+}
+
+/* Status Dot */
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.status-dot.green {
+  background-color: green;
+}
+
+.status-dot.red {
+  background-color: red;
+}
+

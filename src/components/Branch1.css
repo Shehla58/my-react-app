@@ -1,0 +1,60 @@
+
+
+ /* Table wrapper */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  padding: 10px;
+  background: #f8f8f8; /* Light background */
+ 
+
+/* Table styling */
+ .branch-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+} 
+
+/* Header row */
+ .branch-table thead {
+  /* background: black; */
+  color: black;
+}
+
+.branch-table th {
+  font-weight: bold;
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+  position: relative;
+  white-space: nowrap;
+} 
+
+/* Sorting icon */
+ .sort-icon {
+  margin-left: 5px;
+  font-size: 12px;
+} 
+
+/* Table rows */
+ .branch-table td {
+  padding: 12px;
+  font-size: 14px;
+  white-space: nowrap;
+  border-bottom: 1px solid #ddd;
+} 
+
+/* Empty first and second-last columns */
+ .branch-table td:first-child,
+.branch-table td:nth-last-child(2) {
+  width: 50px;
+} 
+
+/* Settings icon column */
+ .settings-icon {
+  font-size: 16px;
+  cursor: pointer;
+  color: #555;
+  margin-left: 20px;
+} 
+}

@@ -1,0 +1,82 @@
+
+  /* Full-page dark background */
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #121212; /* Dark theme */
+  }
+  
+  /* Centered container */
+  .password-container {
+    text-align: center;
+    width: 350px;
+  }
+  
+  /* Profile image */
+  .profile-image {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+  }
+  
+  /* Title */
+  .title {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+  }
+  
+  /* Black box around password input */
+  .password-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #222; /* Dark block */
+    border-radius: 30px;
+    padding: 12px;
+    width: 100%;
+    position: relative;
+  }
+  
+  /* Password input */
+  .password-field {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+  }
+  
+  /* Left icon (Eye Slash) */
+  .icon-left {
+    position: absolute;
+    left: -40px;
+    color: gray;
+    font-size: 22px;
+  }
+  
+  /* Right icon (Arrow Circle) */
+  .icon-right {
+    position: absolute;
+    right: -40px;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+  }
+  
+  /* Forgot Password text */
+  .forgot-password {
+    color: gray;
+    font-size: 14px;
+    margin-top: 15px;
+    cursor: pointer;
+  }
+  
+  
